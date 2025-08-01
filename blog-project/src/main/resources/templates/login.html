@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="xxx">
+    <meta name="keywords" content="xxx, yyy, zzz">
+    <meta name="author" content="xxx">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <link rel="icon" href="xxx.ico" type="image/x-icon">
+    <title th:text="${title}">Titolo</title>
+
+    <!-- link CSS BootStrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <div class="container vh-100">
+        <div class="row h-100 flex-column align-items-center justify-content-center">
+            <h1 class="col-12 text-center mt-3 mb-5">Login</h1>
+            <div class="col-8">
+                <!-- messaggio di errore -->
+                <div th:if="${param.error}">Errore di login</div>
+                <!-- messaggio di successo -->
+                <div th:if="${param.logout}">Login con successo</div>
+            </div>
+            <div class="col-lg-6 my-3">
+                <form th:action="@{/login}" method="POST" class="row">
+                    <div class="mb-3 col-7">
+                        <label for="username" class="form-label">Username</label>
+                        <input type="text" class="form-control" id="username" name="username">
+                    </div>
+                    <div class="mb-3 col-7">
+                        <label for="password" class="form-label">Password</label>
+                        <input type="password" class="form-control" id="password" name="password" required>
+                    </div>
+                    <div class="mb-3 mt-1 col-12 d-flex justify-content-between">
+                        <button type="reset" class="btn btn-warning">Reset</button>
+                        <button type="submit" class="btn btn-primary">Login</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- CDN JavaScript -->
+    <!-- script fontAwsome -->
+    <script src="https://kit.fontawesome.com/141c05eb74.js" crossorigin="anonymous"></script>
+    <!-- script Bootstrap-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

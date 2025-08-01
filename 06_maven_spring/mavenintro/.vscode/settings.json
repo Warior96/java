@@ -1,0 +1,8 @@
+{
+    "workbench.colorCustomizations": {
+        "activityBar.background": "#262760",
+        "titleBar.activeBackground": "#363686",
+        "titleBar.activeForeground": "#FAFAFD"
+    },
+    "java.configuration.updateBuildConfiguration": "interactive"
+}

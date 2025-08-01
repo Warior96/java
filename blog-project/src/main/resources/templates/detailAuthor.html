@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="xxx">
+    <meta name="keywords" content="xxx, yyy, zzz">
+    <meta name="author" content="xxx">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <link rel="icon" href="xxx.ico" type="image/x-icon">
+    <title th:text="${title}">Titolo</title>
+
+    <!-- CDN -->
+    <!-- link CSS BootStrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <a th:href="@{/authors}" class="position-absolute top-0 start-0 btn btn-outline-primary m-5">
+        Tutti gli autori
+    </a>
+
+    <div class="container vh-100">
+        <div class="row h-100 flex-column align-items-center justify-content-center">
+            <h1 th:text="${title}" class="col-12 text-center mt-3 mb-5">Titolo</h1>
+            <div class="col-lg-6 my-3">
+                <ul class="list-group">
+                    <li class="list-group-item">
+                        <strong>Nome: </strong>
+                        <span th:text="${author.firstname}">nome</span>
+                    </li>
+                    <li class="list-group-item">
+                        <strong>Cognome: </strong>
+                        <span th:text="${author.lastname}">cognome</span>
+                    </li>
+                    <li class="list-group-item"><strong>Email: </strong>
+                        <span th:text="${author.email}">email</span>
+                    </li>
+                    <li class="list-group-item"><strong>Numero di post: </strong>
+                        <span th:text="${author.postsCount}">numero post</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="col-7">
+                <img src="https://picsum.photos/800/200" alt="" class="img-fluid">
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <!-- CDN JavaScript -->
+    <!-- script fontAwsome -->
+    <script src="https://kit.fontawesome.com/141c05eb74.js" crossorigin="anonymous"></script>
+    <!-- script Bootstrap-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

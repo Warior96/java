@@ -1,0 +1,12 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar"
+    ],
+    "workbench.colorCustomizations": {
+        "activityBar.background": "#1e1845",
+        "titleBar.activeBackground": "#32084a",
+        "titleBar.activeForeground": "#F5FBF9"
+    }
+}
